@@ -1,0 +1,50 @@
+{
+  "device": {
+    "ip": "192.168.1.100",
+    "port": 8081,
+    "deviceId": "",
+    "deviceKey": "",
+    "outlet": 0
+  },
+  "state": {
+    "power": "off",
+    "currentMode": null,
+    "lastOffAt": 0
+  },
+  "timing": {
+    "resetThreshold": 2,
+    "resetWait": 3,
+    "offGap": 0.3,
+    "stepSettle": 0.2,
+    "timeout": 3
+  },
+  "modes": [
+    {
+      "name": "White"
+    },
+    {
+      "name": "RGB Flash"
+    },
+    {
+      "name": "Smooth RGB"
+    },
+    {
+      "name": "Blue"
+    },
+    {
+      "name": "Green"
+    },
+    {
+      "name": "Red"
+    },
+    {
+      "name": "Cyan"
+    },
+    {
+      "name": "Pink"
+    },
+    {
+      "name": "Yellow"
+    }
+  ]
+}
